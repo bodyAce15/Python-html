@@ -4,7 +4,9 @@
 		<div class="col-sm-3 catalog-list list-group">
 			<h2>Categeries</h2>
 			{% for catalog in catalogs %}
-			<h3 class="list-group-item">{{ catalog.catalogName }}</h3>
+			<a href="{{ url_for('showCatalogItems', name=catalog.catalogName)}}">
+				<h3 class="list-group-item">{{ catalog.catalogName }}</h3>
+			</a>
 			{% endfor %}
 		</div>
 
